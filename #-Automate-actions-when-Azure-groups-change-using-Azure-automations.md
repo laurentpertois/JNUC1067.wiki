@@ -1,6 +1,4 @@
-# Automate actions when Azure groups change using Azure automations
-
-## Summary
+# Summary
 
 There are circumstances where you want an action to happen on a device managed by Jamf Pro when a group changes in Azure. For example, a user is added or removed from a group and you want to force an inventory update or, in that example, put the device in lost mode.
 
