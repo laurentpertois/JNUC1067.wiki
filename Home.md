@@ -10,3 +10,13 @@ This document will detail the various elements and tasks needed to implement thi
 
 The document will also reference two PowerShell scripts needed for this task.
 
+## Table of content
+
+- [1. App Registration](https://github.com/laurentpertois/JNUC1067/wiki/1.-App-Registration)
+- [2. Resource Groups](https://github.com/laurentpertois/JNUC1067/wiki/2.-Resource-Groups)
+- [3. Log Analytics workspaces](https://github.com/laurentpertois/JNUC1067/wiki/3.-Log-Analytics-workspaces)
+- [4. Send Audit Logs to the Log Analytics workspace](https://github.com/laurentpertois/JNUC1067/wiki/4.-Send-Audit-Logs-to-the-Log-Analytics-workspace)
+- [5. Action group](https://github.com/laurentpertois/JNUC1067/wiki/5.-Action-group)
+- [6. Alert rule](https://github.com/laurentpertois/JNUC1067/wiki/6.-Alert-rule)
+- [7. Key Vault](https://github.com/laurentpertois/JNUC1067/wiki/7.-Key-Vault)
+- [8. Send commands to the device using the action group](https://github.com/laurentpertois/JNUC1067/wiki/8.-Send-command-to-the-device-using-the-action-group)
