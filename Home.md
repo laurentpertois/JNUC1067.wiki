@@ -8,4 +8,5 @@ Using technologies available in Azure and Jamf Pro API we can have automations t
 
 This document will detail the various elements and tasks needed to implement this feature.
 
-The document will also reference three PowerShell scripts needed for this task.
+The document will also reference two PowerShell scripts needed for this task.
+
