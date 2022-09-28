@@ -10,6 +10,8 @@ This document will detail the various elements and tasks needed to implement thi
 
 The document will also reference two PowerShell scripts needed for this task.
 
+![Demo](https://github.com/laurentpertois/JNUC1067/blob/main/Images/Demo.gif)
+
 ## Table of content
 
 - [1. App Registration](https://github.com/laurentpertois/JNUC1067/wiki/1.-App-Registration)
